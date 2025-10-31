@@ -9592,6 +9592,7 @@ GameObject:
   - component: {fileID: 7360734689971838339}
   - component: {fileID: 4323823885524239279}
   - component: {fileID: 204926504594557132}
+  - component: {fileID: 3246576333555622482}
   m_Layer: 0
   m_Name: BloodExplosion
   m_TagString: Untagged
@@ -14419,3 +14420,17 @@ ParticleSystemRenderer:
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
   m_MaskInteraction: 0
+--- !u!114 &3246576333555622482
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4754562802893167207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4d821dd53d204c46b090ea6cc4ac12e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _ps: {fileID: 4323823885524239279}
+  _delayDestroy: 1

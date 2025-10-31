@@ -99,23 +99,22 @@ public class HeadDamageReceiver : MonoBehaviour
             StopCoroutine(_soundCoroutine);
         
         _soundCoroutine = StartCoroutine(PlayPainWithDelay(0.1f));
-        SpawnBruise(hitPoint, hitNormal);
     }
     
     private int GetBlendShapeIndex(Vector3 localHit)
     {
-        Vector3 globalHit = localHit - headCenter.position;
+        Vector3 target = localHit - headCenter.position;
         
-        if (globalHit.y > minY && globalHit.x > -5f && globalHit.x < 5f)
+        if (target.y > minY && target.x > -5f && target.x < 5f)
             return foreheadBlendShapeIndex;
         
-        if (globalHit.y < minY)
+        if (target.y < minY)
             return jawBlendShapeIndex;
         
-        if (globalHit.x < -minX)
+        if (target.x < -minX)
             return leftBlendShapeIndex;
   
-        if (globalHit.x > minX)
+        if (target.x > minX)
             return rightBlendShapeIndex;
         
         return -1;
@@ -126,19 +125,6 @@ public class HeadDamageReceiver : MonoBehaviour
         hitAudioPlayer?.PlayHitSound();
         yield return new WaitForSeconds(delay);
         hitAudioPlayer?.PlayPainSound();
-    }
-    
-    private void SpawnBruise(Vector3 hitPoint, Vector3 hitNormal)
-    {
-        if (bruisePrefabs == null || bruisePrefabs.Length == 0) 
-            return;
-
-        GameObject prefab = bruisePrefabs[Random.Range(0, bruisePrefabs.Length)];
-        GameObject decal = Instantiate(prefab);
-        decal.transform.position = hitPoint + hitNormal * 0.01f;
-        decal.transform.rotation = Quaternion.LookRotation(hitNormal);
-        decal.transform.Rotate(Vector3.forward, Random.Range(0f, 360f));
-        decal.transform.SetParent(headMesh.transform);
     }
 
     private IEnumerator HitReaction(Vector3 targetEuler)

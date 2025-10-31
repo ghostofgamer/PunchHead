@@ -4840,6 +4840,7 @@ GameObject:
   - component: {fileID: 266445120509577957}
   - component: {fileID: 1938516527014498722}
   - component: {fileID: 2349432914306507037}
+  - component: {fileID: 8472487737912312396}
   m_Layer: 0
   m_Name: BloodSplatCritical (1)
   m_TagString: Untagged
@@ -9658,6 +9659,20 @@ ParticleSystemRenderer:
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
   m_MaskInteraction: 0
+--- !u!114 &8472487737912312396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8124574017496064999}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4d821dd53d204c46b090ea6cc4ac12e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _ps: {fileID: 1938516527014498722}
+  _delayDestroy: 1
 --- !u!1 &8312407586603660517
 GameObject:
   m_ObjectHideFlags: 0

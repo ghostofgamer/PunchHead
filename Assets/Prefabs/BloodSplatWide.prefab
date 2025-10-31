@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3984313686838492256}
   - component: {fileID: 363765108486194759}
   - component: {fileID: 3973485454566867535}
+  - component: {fileID: 2610856785095804237}
   m_Layer: 0
   m_Name: BloodSplatWide
   m_TagString: Untagged
@@ -4828,3 +4829,17 @@ ParticleSystemRenderer:
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
   m_MaskInteraction: 0
+--- !u!114 &2610856785095804237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1001555356393049162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4d821dd53d204c46b090ea6cc4ac12e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _ps: {fileID: 363765108486194759}
+  _delayDestroy: 1
